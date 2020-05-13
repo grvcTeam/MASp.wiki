@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/grvcTeam/MASp/blob/master/image/MASp.png" width="25%">
+<img src="https://github.com/grvcTeam/MASp/blob/master/image/MASp.png" width="30%">
 </p>
 
 Welcome to the MAS<sup>+</sup> Wiki!
